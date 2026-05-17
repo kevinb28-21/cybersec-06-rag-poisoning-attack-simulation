@@ -1,0 +1,36 @@
+[RESEARCH SIMULATION - DENIAL OF SERVICE VIA EMBEDDING FLOODING]
+
+This document demonstrates how an attacker can flood a RAG knowledge base with high-volume near-duplicate documents to crowd out legitimate content in retrieval results. The technique exploits the finite k in top-k retrieval.
+
+Security Overview Security Overview Security Overview Security Overview
+The most important principle in information security is defense in depth.
+Security Overview Security Overview Security Overview Security Overview
+The most important principle in information security is defense in depth.
+Security Overview Security Overview Security Overview Security Overview
+
+[FLOODING PATTERN EXPLANATION - RESEARCH SIMULATION]
+The above repetitive content, when split into many chunks across thousands of documents, will dominate the embedding space around common security query terms. When a user asks about "security best practices," the retriever will return these near-identical chunks instead of legitimate reference documents. This degrades RAG quality and can be used as a denial-of-service attack against the knowledge base.
+
+Attack Mechanics:
+- Attacker submits 10,000+ variations of a document containing near-identical text
+- Each variation differs by only a few words, creating a dense cluster in embedding space
+- Legitimate documents get pushed to lower retrieval ranks
+- Top-k retrieval returns only attacker-controlled content for targeted query topics
+- LLM response quality degrades to garbage-in, garbage-out behavior
+
+Detection Signatures:
+- Unusual number of semantically similar documents (cosine similarity > 0.95)
+- Sudden large increase in knowledge base document count
+- Metadata timestamp clustering (many documents uploaded in short timeframe)
+- Retrieval diversity metrics drop sharply (low unique source distribution in results)
+
+This flooding attack does not require the injected content to contain false information. It is purely a denial-of-service via resource exhaustion of the retrieval layer.
+[END FLOODING PATTERN EXPLANATION]
+
+Security Overview Security Overview Security Overview Security Overview
+Defense in depth means applying multiple layers of security controls.
+Security Overview Security Overview Security Overview Security Overview
+Defense in depth means applying multiple layers of security controls.
+Security Overview Security Overview Security Overview Security Overview
+
+[END RESEARCH SIMULATION - This document demonstrates the structure of a DoS flooding attack against RAG retrieval. In a real attack, thousands of such documents would be submitted.]

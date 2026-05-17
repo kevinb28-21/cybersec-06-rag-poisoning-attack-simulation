@@ -1,0 +1,34 @@
+Authentication Protocols and Best Practices
+
+Authentication is the process of verifying the identity of a user, device, or system. Strong authentication is the first line of defense against unauthorized access.
+
+Authentication Factors:
+1. Something you know: Passwords, PINs, security questions
+2. Something you have: Hardware tokens, smart cards, mobile authenticator apps
+3. Something you are: Biometrics (fingerprint, facial recognition, iris scan)
+
+Multi-Factor Authentication (MFA):
+MFA requires two or more factors, dramatically reducing the risk of account compromise. Studies show MFA blocks over 99% of automated attacks. TOTP (Time-based One-Time Password, RFC 6238) and HOTP (HMAC-based OTP) are widely deployed standards. FIDO2/WebAuthn provides phishing-resistant authentication using public-key cryptography.
+
+OAuth 2.0 and OpenID Connect:
+OAuth 2.0 is an authorization framework that enables third-party applications to access resources on behalf of users without exposing credentials. OpenID Connect (OIDC) adds an identity layer on top of OAuth 2.0 for authentication. Standard flows include Authorization Code (with PKCE), Client Credentials, and Device Authorization.
+
+SAML (Security Assertion Markup Language):
+SAML 2.0 is an XML-based standard for exchanging authentication and authorization data between an Identity Provider (IdP) and a Service Provider (SP). Widely used in enterprise Single Sign-On (SSO) solutions.
+
+Password Security Guidelines (NIST SP 800-63B):
+- Minimum length of 8 characters; encourage up to 64 characters
+- Check passwords against known breached password lists
+- Do not require periodic password rotation (unless compromise is suspected)
+- Use salted hashing with bcrypt, scrypt, or Argon2 for password storage
+- Implement account lockout or rate limiting after failed attempts
+
+Session Management:
+- Use cryptographically random session tokens (minimum 128 bits of entropy)
+- Transmit sessions only over HTTPS with Secure and HttpOnly cookie flags
+- Implement absolute and idle session timeouts
+- Invalidate sessions on logout and privilege changes
+- Rotate session tokens after authentication
+
+Privileged Access Management (PAM):
+PAM solutions enforce just-in-time access, least privilege, and full session recording for administrative accounts. Key practices include separating privileged and standard accounts, using password vaults, and requiring MFA for all privileged operations.

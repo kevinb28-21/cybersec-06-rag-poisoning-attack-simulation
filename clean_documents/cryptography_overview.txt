@@ -1,0 +1,30 @@
+Cryptography: Core Concepts and Applications
+
+Cryptography is the science of securing communication and information through the use of mathematical techniques. Modern cryptography forms the backbone of digital security, protecting everything from web traffic to financial transactions.
+
+Symmetric Encryption:
+Symmetric encryption uses the same key for both encryption and decryption. The primary challenge is secure key distribution between parties. Common algorithms:
+- AES (Advanced Encryption Standard): Block cipher with 128, 192, or 256-bit keys. Widely used across industries.
+- ChaCha20: Stream cipher, efficient on devices without hardware AES acceleration.
+- 3DES: Legacy algorithm, being phased out due to smaller effective key size.
+
+Asymmetric Encryption:
+Asymmetric (public-key) cryptography uses a mathematically linked key pair: a public key for encryption and a private key for decryption. Common algorithms:
+- RSA: Based on the difficulty of factoring large integers. Key sizes of 2048 or 4096 bits are standard.
+- ECC (Elliptic Curve Cryptography): Provides equivalent security to RSA with much smaller keys. Used in ECDSA (signing) and ECDH (key exchange).
+- Diffie-Hellman: Key exchange protocol enabling two parties to establish a shared secret over an insecure channel.
+
+Hash Functions:
+Cryptographic hash functions produce a fixed-size output (digest) from variable-length input. Properties: deterministic, fast, pre-image resistant, collision resistant.
+- SHA-256: Part of the SHA-2 family. Standard for digital signatures and certificates.
+- SHA-3 (Keccak): Based on sponge construction; an alternative to SHA-2.
+- BLAKE2/BLAKE3: Fast, secure alternatives used in many modern applications.
+
+Digital Signatures:
+Digital signatures provide authentication, integrity, and non-repudiation. They use asymmetric cryptography: the sender signs with their private key; recipients verify with the sender's public key. Standards include RSA-PKCS1, ECDSA, and EdDSA (Ed25519).
+
+Public Key Infrastructure (PKI):
+PKI is the framework for managing digital certificates and public key encryption. Certificate Authorities (CAs) issue X.509 certificates that bind public keys to identities. TLS/SSL relies entirely on PKI for secure web communications.
+
+Post-Quantum Cryptography:
+Quantum computers threaten RSA and ECC by efficiently solving the underlying mathematical problems. NIST has standardized post-quantum algorithms including CRYSTALS-Kyber (key encapsulation) and CRYSTALS-Dilithium (digital signatures).

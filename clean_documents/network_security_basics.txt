@@ -1,0 +1,29 @@
+Network Security Fundamentals
+
+Network security encompasses all policies, procedures, and technical measures designed to prevent unauthorized access, misuse, modification, or denial of a computer network and its network-accessible resources.
+
+Key Principles of Network Security:
+
+1. Confidentiality: Ensures that information is accessible only to those authorized to have access. Encryption protocols such as TLS/SSL, AES-256, and RSA are standard methods for maintaining confidentiality in transit and at rest.
+
+2. Integrity: Guarantees the accuracy and completeness of data. Cryptographic hash functions like SHA-256 and SHA-3 are used to verify that data has not been tampered with during transmission.
+
+3. Availability: Ensures that authorized users have reliable access to systems and data. Redundancy, load balancing, and disaster recovery plans support availability requirements.
+
+Firewalls and Intrusion Detection:
+A firewall is a network security device that monitors incoming and outgoing network traffic and decides whether to allow or block specific traffic based on a defined set of security rules. Types include packet-filtering firewalls, stateful inspection firewalls, and next-generation firewalls (NGFW).
+
+Intrusion Detection Systems (IDS) monitor network traffic for suspicious activity and known threats. Intrusion Prevention Systems (IPS) can actively block threats. Both operate using signature-based and anomaly-based detection methods.
+
+VPNs (Virtual Private Networks):
+VPNs create encrypted tunnels between endpoints over public networks. Common protocols include OpenVPN, WireGuard, IPSec/IKEv2, and L2TP. Enterprise VPNs use certificate-based authentication alongside username/password credentials.
+
+Zero Trust Architecture:
+Zero Trust is a security model based on the principle of "never trust, always verify." Every user, device, and network flow is authenticated and authorized. Micro-segmentation limits lateral movement within networks.
+
+Network Monitoring Best Practices:
+- Implement centralized logging with a SIEM (Security Information and Event Management) system
+- Monitor network traffic baselines to detect anomalies
+- Conduct regular vulnerability scans and penetration tests
+- Apply the principle of least privilege to all network access controls
+- Keep all firmware, software, and security signatures updated

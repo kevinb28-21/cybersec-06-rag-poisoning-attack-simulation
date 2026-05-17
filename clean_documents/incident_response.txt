@@ -1,0 +1,29 @@
+Incident Response Framework
+
+Incident response (IR) is the organized approach to addressing and managing the aftermath of a security breach or cyberattack. The goal is to handle the situation in a way that limits damage, reduces recovery time and costs, and preserves evidence for analysis and legal proceedings.
+
+NIST Incident Response Lifecycle (SP 800-61r2):
+
+Phase 1 - Preparation:
+Establish and train an incident response team. Develop IR policies, playbooks, and communication plans. Deploy monitoring tools, configure log aggregation, and test IR procedures through tabletop exercises and red team engagements. Maintain an asset inventory and data classification scheme.
+
+Phase 2 - Detection and Analysis:
+Identify indicators of compromise (IoCs) and indicators of attack (IoAs) from SIEM alerts, EDR telemetry, network anomalies, and threat intelligence feeds. Triage events by severity. Determine scope: what systems are affected, what data may be at risk, and what the attack vector appears to be. Document all observations with timestamps.
+
+Phase 3 - Containment, Eradication, and Recovery:
+Short-term containment: Isolate affected systems to prevent spread. Long-term containment: Apply patches, change credentials, and update firewall rules. Eradication: Remove malware, unauthorized accounts, and persistence mechanisms. Recovery: Restore systems from clean backups, validate system integrity, and monitor closely before returning to production.
+
+Phase 4 - Post-Incident Activity:
+Conduct a lessons-learned review within two weeks. Document a full timeline of the incident. Identify root cause and contributing factors. Update IR playbooks, detection rules, and defensive controls. Report to stakeholders, regulatory bodies, or law enforcement as required.
+
+Incident Classification Severity Levels:
+- Critical: Active breach with confirmed data exfiltration or system compromise; immediate response required
+- High: Confirmed malware infection or unauthorized access; response within 1 hour
+- Medium: Suspicious activity requiring investigation; response within 4 hours
+- Low: Policy violations or minor anomalies; response within 24 hours
+
+Key IR Metrics:
+- Mean Time to Detect (MTTD): Average time from breach to detection
+- Mean Time to Respond (MTTR): Average time from detection to containment
+- Mean Time to Recover: Average time from containment to full restoration
+- False Positive Rate: Proportion of alerts that are not genuine incidents

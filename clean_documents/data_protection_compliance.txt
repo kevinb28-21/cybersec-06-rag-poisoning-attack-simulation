@@ -1,0 +1,32 @@
+Data Protection and Compliance
+
+Data protection encompasses the policies, procedures, and technical controls organizations use to safeguard personal and sensitive information throughout its lifecycle.
+
+Key Regulatory Frameworks:
+
+GDPR (General Data Protection Regulation):
+The EU's comprehensive data protection law applies to any organization processing personal data of EU residents. Core principles: lawfulness, fairness, and transparency; purpose limitation; data minimization; accuracy; storage limitation; integrity and confidentiality; accountability. Data subjects have rights including access, rectification, erasure, portability, and objection. Breaches affecting rights of individuals must be reported to supervisory authorities within 72 hours.
+
+CCPA/CPRA (California Consumer Privacy Act/Rights Act):
+Grants California consumers rights to know what personal information is collected, delete personal information, opt-out of sale/sharing, and correct inaccurate information. Applies to businesses meeting certain thresholds (revenue, data volume, or deriving income from selling personal data).
+
+HIPAA (Health Insurance Portability and Accountability Act):
+Governs Protected Health Information (PHI) in the US healthcare sector. The Security Rule requires administrative, physical, and technical safeguards for electronic PHI. The Breach Notification Rule mandates notification to HHS and affected individuals for breaches affecting 500+ individuals.
+
+PCI DSS (Payment Card Industry Data Security Standard):
+Applies to entities that store, process, or transmit cardholder data. PCI DSS v4.0 includes 12 requirements covering network security, access control, encryption, monitoring, and policy. Compliance is validated through Qualified Security Assessors (QSAs) or Self-Assessment Questionnaires (SAQs) depending on transaction volume.
+
+Data Classification:
+Organizations should classify data by sensitivity:
+- Public: No restrictions on disclosure
+- Internal: For internal use; not for public release
+- Confidential: Sensitive business information; limited distribution
+- Restricted/Secret: Highly sensitive; strict need-to-know access
+
+Data Lifecycle Management:
+- Collection: Collect only data necessary for stated purposes
+- Storage: Encrypt at rest, apply access controls, maintain inventory
+- Processing: Log access, enforce purpose limitation
+- Sharing: Data Processing Agreements (DPAs) with third parties
+- Retention: Define and enforce retention schedules
+- Deletion: Secure deletion (cryptographic erasure for encrypted storage)

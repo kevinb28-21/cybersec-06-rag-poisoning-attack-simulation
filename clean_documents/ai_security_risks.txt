@@ -1,0 +1,27 @@
+AI Security Risks and Threat Landscape
+
+Artificial Intelligence introduces novel attack surfaces and amplifies existing security challenges. Understanding AI-specific threats is essential for organizations deploying machine learning systems.
+
+Adversarial Machine Learning:
+Adversarial attacks manipulate AI model inputs to cause incorrect outputs. Evasion attacks craft malicious inputs that fool classifiers (e.g., making malware appear benign). Poisoning attacks corrupt training data to degrade model performance or implant backdoors. Model inversion attacks reconstruct training data from model outputs. Membership inference attacks determine whether specific data was used in training.
+
+Large Language Model (LLM) Threats:
+Prompt injection occurs when malicious instructions embedded in user input or retrieved content override system instructions. Jailbreaking attempts bypass safety guardrails through carefully crafted prompts. Data extraction attacks attempt to elicit memorized training data including PII or proprietary information. Hallucination can be exploited to generate disinformation at scale.
+
+RAG (Retrieval-Augmented Generation) Specific Risks:
+RAG systems retrieve external documents to augment LLM responses. This creates unique vulnerabilities: attackers who can influence retrieved documents can indirectly control LLM outputs. Poisoned knowledge bases can cause RAG systems to provide false information, harmful instructions, or biased content. The trust placed in retrieved context makes RAG particularly vulnerable to indirect prompt injection.
+
+Supply Chain Attacks on AI:
+Malicious or compromised models from public repositories (Hugging Face, PyPI) can contain backdoors or embedded malicious code. Training data poisoning through contaminated public datasets (Common Crawl, Wikipedia) can affect models trained on web-scale data. Model watermarking and provenance tracking are emerging defenses.
+
+AI Governance and Security Controls:
+- Implement input validation and output filtering for all LLM-powered systems
+- Apply least privilege to model API access and data retrieval
+- Monitor model outputs for anomalies, policy violations, and unexpected behavior
+- Conduct red team exercises specifically targeting AI systems
+- Maintain audit logs of all model interactions
+- Implement rate limiting and abuse detection for AI endpoints
+- Regularly audit and curate knowledge bases used by RAG systems
+
+Regulatory Landscape:
+The EU AI Act classifies AI systems by risk level and imposes corresponding obligations. NIST AI Risk Management Framework (AI RMF) provides a structured approach to managing AI risks. Organizations should also consider sector-specific guidance from financial regulators, healthcare regulators (FDA), and data protection authorities.
